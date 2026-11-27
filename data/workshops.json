@@ -1,0 +1,186 @@
+[
+  {
+    "slug": "workshop-1",
+    "title": "[Workshop 1 title]",
+    "type": "[Workshop]",
+    "category": "[Category]",
+    "price": "Free",
+    "status": "upcoming",
+    "date": null,
+    "time": "[Start time - End time]",
+    "mode": "[Online / In person]",
+    "location": "[Venue or joining link]",
+    "accent": "coral",
+    "thumbnail": "",
+    "recording": "",
+    "summary": "[One or two sentences about workshop 1.]",
+    "speaker": {
+      "name": "[Speaker 1 name]",
+      "role": "[Role] @ [Company]",
+      "bio": "[Three or four sentences about the speaker: their experience, what they have built, and why they are running this session.]",
+      "linkedin": "",
+      "photo": ""
+    },
+    "about": {
+      "intro": "[Opening paragraph about what this workshop is and why it matters.]",
+      "explore": [
+        "[Topic 1]",
+        "[Topic 2]",
+        "[Topic 3]"
+      ],
+      "audience": "[Who this is perfect for, in one line.]"
+    },
+    "whoShouldJoin": [
+      "[Audience 1]",
+      "[Audience 2]",
+      "[Audience 3]"
+    ],
+    "takeaways": [
+      "[Takeaway 1]",
+      "[Takeaway 2]",
+      "[Takeaway 3]"
+    ],
+    "bonus": {
+      "title": "Unlock bonus resources when you attend",
+      "text": "[What attendees get, e.g. templates, slides or a reading list.]"
+    }
+  },
+  {
+    "slug": "workshop-2",
+    "title": "[Workshop 2 title]",
+    "type": "[Workshop]",
+    "category": "[Category]",
+    "price": "Free",
+    "status": "upcoming",
+    "date": null,
+    "time": "[Start time - End time]",
+    "mode": "[Online / In person]",
+    "location": "[Venue or joining link]",
+    "accent": "indigo",
+    "thumbnail": "",
+    "recording": "",
+    "summary": "[One or two sentences about workshop 2.]",
+    "speaker": {
+      "name": "[Speaker 2 name]",
+      "role": "[Role] @ [Company]",
+      "bio": "[Three or four sentences about the speaker: their experience, what they have built, and why they are running this session.]",
+      "linkedin": "",
+      "photo": ""
+    },
+    "about": {
+      "intro": "[Opening paragraph about what this workshop is and why it matters.]",
+      "explore": [
+        "[Topic 1]",
+        "[Topic 2]",
+        "[Topic 3]"
+      ],
+      "audience": "[Who this is perfect for, in one line.]"
+    },
+    "whoShouldJoin": [
+      "[Audience 1]",
+      "[Audience 2]",
+      "[Audience 3]"
+    ],
+    "takeaways": [
+      "[Takeaway 1]",
+      "[Takeaway 2]",
+      "[Takeaway 3]"
+    ],
+    "bonus": {
+      "title": "Unlock bonus resources when you attend",
+      "text": "[What attendees get, e.g. templates, slides or a reading list.]"
+    }
+  },
+  {
+    "slug": "workshop-3",
+    "title": "[Workshop 3 title]",
+    "type": "[Workshop]",
+    "category": "[Category]",
+    "price": "Free",
+    "status": "upcoming",
+    "date": null,
+    "time": "[Start time - End time]",
+    "mode": "[Online / In person]",
+    "location": "[Venue or joining link]",
+    "accent": "teal",
+    "thumbnail": "",
+    "recording": "",
+    "summary": "[One or two sentences about workshop 3.]",
+    "speaker": {
+      "name": "[Speaker 3 name]",
+      "role": "[Role] @ [Company]",
+      "bio": "[Three or four sentences about the speaker: their experience, what they have built, and why they are running this session.]",
+      "linkedin": "",
+      "photo": ""
+    },
+    "about": {
+      "intro": "[Opening paragraph about what this workshop is and why it matters.]",
+      "explore": [
+        "[Topic 1]",
+        "[Topic 2]",
+        "[Topic 3]"
+      ],
+      "audience": "[Who this is perfect for, in one line.]"
+    },
+    "whoShouldJoin": [
+      "[Audience 1]",
+      "[Audience 2]",
+      "[Audience 3]"
+    ],
+    "takeaways": [
+      "[Takeaway 1]",
+      "[Takeaway 2]",
+      "[Takeaway 3]"
+    ],
+    "bonus": {
+      "title": "Unlock bonus resources when you attend",
+      "text": "[What attendees get, e.g. templates, slides or a reading list.]"
+    }
+  },
+  {
+    "slug": "workshop-4",
+    "title": "[Workshop 4 title]",
+    "type": "[Workshop]",
+    "category": "[Category]",
+    "price": "Free",
+    "status": "upcoming",
+    "date": null,
+    "time": "[Start time - End time]",
+    "mode": "[Online / In person]",
+    "location": "[Venue or joining link]",
+    "accent": "violet",
+    "thumbnail": "",
+    "recording": "",
+    "summary": "[One or two sentences about workshop 4.]",
+    "speaker": {
+      "name": "[Speaker 4 name]",
+      "role": "[Role] @ [Company]",
+      "bio": "[Three or four sentences about the speaker: their experience, what they have built, and why they are running this session.]",
+      "linkedin": "",
+      "photo": ""
+    },
+    "about": {
+      "intro": "[Opening paragraph about what this workshop is and why it matters.]",
+      "explore": [
+        "[Topic 1]",
+        "[Topic 2]",
+        "[Topic 3]"
+      ],
+      "audience": "[Who this is perfect for, in one line.]"
+    },
+    "whoShouldJoin": [
+      "[Audience 1]",
+      "[Audience 2]",
+      "[Audience 3]"
+    ],
+    "takeaways": [
+      "[Takeaway 1]",
+      "[Takeaway 2]",
+      "[Takeaway 3]"
+    ],
+    "bonus": {
+      "title": "Unlock bonus resources when you attend",
+      "text": "[What attendees get, e.g. templates, slides or a reading list.]"
+    }
+  }
+]

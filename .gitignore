@@ -1,0 +1,26 @@
+# Dependencies (reinstall with: npm install)
+node_modules/
+
+# Secrets and environment settings
+.env
+.env.*
+!.env.example
+
+# Form sign-ups: names, emails and phone numbers. Never commit.
+data/leads.json
+
+# Local backups of the data files
+data/*.backup-*.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Editor and OS files
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
