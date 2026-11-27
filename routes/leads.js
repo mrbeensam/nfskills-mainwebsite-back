@@ -1,6 +1,6 @@
 const express = require('express');
 const crypto = require('crypto');
-const { readJson, appendJson } = require('../utils/store');
+const { readJson, saveLead } = require('../utils/store');
 
 const router = express.Router();
 
@@ -50,7 +50,7 @@ router.post('/', async (req, res, next) => {
       type, name, email, phone, course, workshop, message,
       createdAt: new Date().toISOString(),
     };
-    await appendJson('leads.json', lead);
+    await saveLead(lead);
 
     res.status(201).json({ ok: true, id: lead.id });
   } catch (err) {

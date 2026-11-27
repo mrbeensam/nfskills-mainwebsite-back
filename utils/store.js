@@ -1,6 +1,8 @@
-// Tiny JSON-file store. Swap for a real database (MongoDB, Postgres…) when you outgrow it.
+// Program and workshop content lives in JSON files in data/ (edited by hand, committed to git).
+// Form sign-ups are saved to MongoDB when it is configured (see utils/db.js).
 const fs = require('fs/promises');
 const path = require('path');
+const { getDb } = require('./db');
 
 const DATA_DIR = path.join(__dirname, '..', 'data');
 
@@ -28,4 +30,15 @@ function appendJson(file, item) {
   return task;
 }
 
-module.exports = { readJson, appendJson };
+// Form sign-ups go to MongoDB (collection "leads") when MONGODB_URI is set,
+// otherwise to data/leads.json.
+async function saveLead(lead) {
+  const db = await getDb();
+  if (db) {
+    await db.collection('leads').insertOne({ _id: lead.id, ...lead, createdAt: new Date(lead.createdAt) });
+  } else {
+    await appendJson('leads.json', lead);
+  }
+}
+
+module.exports = { readJson, appendJson, saveLead };
