@@ -11,124 +11,130 @@
     "glance": [
       {
         "label": "AI-first curriculum",
-        "title": "[Headline for ai-first curriculum]",
-        "text": "[Two or three sentences describing this part of the program.]",
+        "title": "Learn to build the way modern developers work",
+        "text": "Every module pairs core web fundamentals with AI coding assistants, so you understand the code you ship and can produce it faster. You learn to plan, prompt, review and debug, not just copy and paste.",
         "points": [
-          "[Point 1]",
-          "[Point 2]",
-          "[Point 3]"
+          "HTML, CSS & JavaScript foundations",
+          "React, Node.js & databases",
+          "AI pair programming every week"
         ]
       },
       {
         "label": "Capstone project",
-        "title": "[Headline for capstone project]",
-        "text": "[Two or three sentences describing this part of the program.]",
+        "title": "Ship a complete product from idea to launch",
+        "text": "You design, build and deploy a full stack application of your own, with authentication, a database and an AI-powered feature. Mentors review your code and architecture along the way.",
         "points": [
-          "[Point 1]",
-          "[Point 2]",
-          "[Point 3]"
+          "Your own product idea",
+          "Code reviews from mentors",
+          "Live, deployed URL"
         ]
       },
       {
         "label": "Demo day",
-        "title": "[Headline for demo day]",
-        "text": "[Two or three sentences describing this part of the program.]",
+        "title": "Show your work to people who hire developers",
+        "text": "You present your capstone to mentors, peers and hiring partners, walking through what you built and the decisions behind it. It is practice for the technical conversations you will have in interviews.",
         "points": [
-          "[Point 1]",
-          "[Point 2]",
-          "[Point 3]"
+          "Live product walkthrough",
+          "Feedback from industry guests",
+          "Recorded demo for your portfolio"
         ]
       },
       {
         "label": "Careers & beyond",
-        "title": "[Headline for careers & beyond]",
-        "text": "[Two or three sentences describing this part of the program.]",
+        "title": "Turn your projects into job offers",
+        "text": "We help you present your GitHub, portfolio and résumé the way hiring managers look for them, and prepare you for coding and system design interviews.",
         "points": [
-          "[Point 1]",
-          "[Point 2]",
-          "[Point 3]"
+          "Portfolio & GitHub review",
+          "Mock technical interviews",
+          "Alumni community access"
         ]
       }
     ],
     "phases": [
       {
-        "name": "Phase 1 · [Phase name]",
+        "name": "Phase 1 · Web foundations",
+        "summary": "The building blocks of the web, learnt alongside an AI coding assistant.",
         "modules": [
           {
-            "title": "[Module 1 title]",
-            "text": "[What learners do in this module]"
+            "title": "How the web works",
+            "text": "Understand browsers, servers, HTTP and the tools you will use every day, and set up your developer environment."
           },
           {
-            "title": "[Module 2 title]",
-            "text": "[What learners do in this module]"
+            "title": "HTML & CSS for real layouts",
+            "text": "Build responsive, accessible pages with semantic HTML, Flexbox and Grid."
           },
           {
-            "title": "[Module 3 title]",
-            "text": "[What learners do in this module]"
+            "title": "JavaScript essentials",
+            "text": "Learn variables, functions, arrays, objects and the DOM by building interactive pages."
           },
           {
-            "title": "[Module 4 title]",
-            "text": "[What learners do in this module]"
+            "title": "Coding with AI assistants",
+            "text": "Use AI tools to generate, explain and refactor code, and learn to review what they produce."
           }
-        ],
-        "summary": "[One line about what this phase covers]"
+        ]
       },
       {
-        "name": "Phase 2 · [Phase name]",
+        "name": "Phase 2 · Front end & back end",
+        "summary": "Build modern interfaces and the servers and databases behind them.",
         "modules": [
           {
-            "title": "[Module 5 title]",
-            "text": "[What learners do in this module]"
+            "title": "React fundamentals",
+            "text": "Create component-based interfaces with state, props, hooks and routing."
           },
           {
-            "title": "[Module 6 title]",
-            "text": "[What learners do in this module]"
+            "title": "APIs with Node.js & Express",
+            "text": "Build REST APIs that handle requests, validation and errors."
           },
           {
-            "title": "[Module 7 title]",
-            "text": "[What learners do in this module]"
+            "title": "Databases & data modelling",
+            "text": "Store and query data with SQL and MongoDB, and design schemas that scale."
           },
           {
-            "title": "[Module 8 title]",
-            "text": "[What learners do in this module]"
+            "title": "Authentication & security basics",
+            "text": "Add sign-up, login and protected routes, and avoid common web security mistakes."
           }
-        ],
-        "summary": "[One line about what this phase covers]"
+        ]
       },
       {
-        "name": "Phase 3 · [Phase name]",
+        "name": "Phase 3 · AI features & shipping",
+        "summary": "Add AI to your apps, test them and put them in front of real users.",
         "modules": [
           {
-            "title": "[Module 9 title]",
-            "text": "[What learners do in this module]"
+            "title": "Building with LLM APIs",
+            "text": "Add chat, summarising and search features to your apps using large language model APIs."
           },
           {
-            "title": "[Module 10 title]",
-            "text": "[What learners do in this module]"
+            "title": "Testing & debugging",
+            "text": "Write automated tests and use AI and dev tools to track down bugs quickly."
           },
           {
-            "title": "[Module 11 title]",
-            "text": "[What learners do in this module]"
+            "title": "Git, CI/CD & deployment",
+            "text": "Collaborate with Git and GitHub and deploy front ends and back ends to the cloud."
           },
           {
-            "title": "[Module 12 title]",
-            "text": "[What learners do in this module]"
+            "title": "Capstone build",
+            "text": "Plan, build and launch your own full stack product with mentor support."
           }
-        ],
-        "summary": "[One line about what this phase covers]"
+        ]
       }
     ],
     "tools": [
-      "[Tool 1]",
-      "[Tool 2]",
-      "[Tool 3]",
-      "[Tool 4]",
-      "[Tool 5]",
-      "[Tool 6]"
+      "HTML & CSS",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "PostgreSQL",
+      "Git & GitHub",
+      "GitHub Copilot",
+      "Cursor",
+      "OpenAI API",
+      "Vercel"
     ],
-    "offer": "[Offer line, e.g. apply today and get a free bonus resource]",
+    "offer": "Apply today and get a free AI coding prompt library for web developers",
     "experts": null,
-    "brochure": "",
+    "brochure": "assets/brochures/ai-full-stack-developer.pdf",
     "mentors": [
       {
         "name": "[Mentor 1 name]",
@@ -165,36 +171,36 @@
     ],
     "projects": [
       {
-        "title": "[Project 1 title]",
-        "company": "[Company or domain]",
-        "text": "[What learners build in this project and the problem it solves.]",
+        "title": "AI-powered task manager",
+        "company": "Productivity",
+        "text": "Build a task app with accounts and a database, plus an AI assistant that breaks big goals into actionable tasks.",
         "brief": ""
       },
       {
-        "title": "[Project 2 title]",
-        "company": "[Company or domain]",
-        "text": "[What learners build in this project and the problem it solves.]",
+        "title": "E-commerce storefront",
+        "company": "Retail",
+        "text": "Create a product catalogue, cart and checkout flow with an admin panel for managing orders and stock.",
         "brief": ""
       },
       {
-        "title": "[Project 3 title]",
-        "company": "[Company or domain]",
-        "text": "[What learners build in this project and the problem it solves.]",
+        "title": "Smart support chatbot",
+        "company": "Customer service",
+        "text": "Build a chatbot that answers customer questions from a company's own help articles and hands off to a human when needed.",
         "brief": ""
       }
     ],
     "perks": [
       {
-        "title": "[Career support item 1]",
-        "text": "[Short description]"
+        "title": "Portfolio & GitHub review",
+        "text": "Mentors review your projects and GitHub profile so they show your best work clearly."
       },
       {
-        "title": "[Career support item 2]",
-        "text": "[Short description]"
+        "title": "Mock technical interviews",
+        "text": "Practise coding rounds and project walkthroughs with feedback from working developers."
       },
       {
-        "title": "[Career support item 3]",
-        "text": "[Short description]"
+        "title": "Résumé & LinkedIn support",
+        "text": "Shape your résumé and LinkedIn profile around the projects you have shipped."
       }
     ],
     "pricing": {
@@ -203,32 +209,32 @@
       "note": "[Offer note, e.g. special price for the next 15 seats]",
       "emi": "[No-cost EMI available]",
       "includes": [
-        "[What's included 1]",
-        "[What's included 2]",
-        "[What's included 3]",
-        "[What's included 4]"
+        "Live mentor-led sessions and recordings",
+        "Hands-on projects with code reviews",
+        "Capstone project and demo day",
+        "Certificate of completion"
       ]
     },
     "faqs": [
       {
-        "q": "[Question 1]",
-        "a": "[Answer]"
+        "q": "Do I need coding experience to join?",
+        "a": "No. The program starts from web fundamentals. Being comfortable with a computer and willing to practise regularly is what matters most."
       },
       {
-        "q": "[Question 2]",
-        "a": "[Answer]"
+        "q": "Will AI tools do the coding for me?",
+        "a": "AI tools speed you up, but you learn to understand, review and fix the code they produce. Employers hire developers who can think, not just prompt."
       },
       {
-        "q": "[Question 3]",
-        "a": "[Answer]"
+        "q": "What will I have built by the end?",
+        "a": "Several portfolio projects and a deployed capstone application, all on your GitHub, that you can show to employers."
       },
       {
-        "q": "[Question 4]",
-        "a": "[Answer]"
+        "q": "Can I join while working or studying?",
+        "a": "Yes. Sessions are scheduled for working professionals and students, and recordings are available if you miss a class."
       },
       {
-        "q": "[Question 5]",
-        "a": "[Answer]"
+        "q": "What kind of roles can this lead to?",
+        "a": "Graduates typically apply for roles such as junior full stack developer, front end developer, back end developer or web developer."
       }
     ]
   },
@@ -244,124 +250,130 @@
     "glance": [
       {
         "label": "AI-first curriculum",
-        "title": "[Headline for ai-first curriculum]",
-        "text": "[Two or three sentences describing this part of the program.]",
+        "title": "Learn cloud engineering for how teams work today",
+        "text": "You learn Linux, networking and the major cloud services, then use AI assistants to write infrastructure code, troubleshoot faster and automate routine operations.",
         "points": [
-          "[Point 1]",
-          "[Point 2]",
-          "[Point 3]"
+          "Linux, networking & AWS",
+          "Docker, Kubernetes & Terraform",
+          "AI for automation & troubleshooting"
         ]
       },
       {
         "label": "Capstone project",
-        "title": "[Headline for capstone project]",
-        "text": "[Two or three sentences describing this part of the program.]",
+        "title": "Run a production-style system end to end",
+        "text": "You design and deploy a scalable application on the cloud with infrastructure as code, a CI/CD pipeline, monitoring and cost controls, and defend your design choices to mentors.",
         "points": [
-          "[Point 1]",
-          "[Point 2]",
-          "[Point 3]"
+          "Architecture you design yourself",
+          "Fully automated deployment",
+          "Monitoring and alerts in place"
         ]
       },
       {
         "label": "Demo day",
-        "title": "[Headline for demo day]",
-        "text": "[Two or three sentences describing this part of the program.]",
+        "title": "Present your architecture like a real engineer",
+        "text": "You walk mentors, peers and hiring partners through your capstone architecture, how it scales, what it costs and how you would handle an outage.",
         "points": [
-          "[Point 1]",
-          "[Point 2]",
-          "[Point 3]"
+          "Architecture walkthrough",
+          "Feedback from industry guests",
+          "Recorded demo for your portfolio"
         ]
       },
       {
         "label": "Careers & beyond",
-        "title": "[Headline for careers & beyond]",
-        "text": "[Two or three sentences describing this part of the program.]",
+        "title": "Get ready for cloud and DevOps roles",
+        "text": "We help you prepare for cloud certifications and interviews, and present your projects so hiring managers can see what you can run in production.",
         "points": [
-          "[Point 1]",
-          "[Point 2]",
-          "[Point 3]"
+          "Certification preparation guidance",
+          "Mock technical interviews",
+          "Alumni community access"
         ]
       }
     ],
     "phases": [
       {
-        "name": "Phase 1 · [Phase name]",
+        "name": "Phase 1 · Cloud foundations",
+        "summary": "The systems knowledge every cloud engineer relies on.",
         "modules": [
           {
-            "title": "[Module 1 title]",
-            "text": "[What learners do in this module]"
+            "title": "Linux & the command line",
+            "text": "Work confidently in Linux: files, processes, permissions, users and shell scripting."
           },
           {
-            "title": "[Module 2 title]",
-            "text": "[What learners do in this module]"
+            "title": "Networking essentials",
+            "text": "Understand IP addressing, DNS, HTTP, load balancers and firewalls."
           },
           {
-            "title": "[Module 3 title]",
-            "text": "[What learners do in this module]"
+            "title": "Core cloud services",
+            "text": "Launch and connect compute, storage, databases and networking on AWS."
           },
           {
-            "title": "[Module 4 title]",
-            "text": "[What learners do in this module]"
+            "title": "AI assistants for operations",
+            "text": "Use AI tools to write scripts, explain errors and read documentation faster."
           }
-        ],
-        "summary": "[One line about what this phase covers]"
+        ]
       },
       {
-        "name": "Phase 2 · [Phase name]",
+        "name": "Phase 2 · Containers & automation",
+        "summary": "Package, deploy and manage applications the modern way.",
         "modules": [
           {
-            "title": "[Module 5 title]",
-            "text": "[What learners do in this module]"
+            "title": "Docker & containers",
+            "text": "Package applications into containers and run multi-service setups locally."
           },
           {
-            "title": "[Module 6 title]",
-            "text": "[What learners do in this module]"
+            "title": "Kubernetes",
+            "text": "Deploy, scale and update containerised applications on a Kubernetes cluster."
           },
           {
-            "title": "[Module 7 title]",
-            "text": "[What learners do in this module]"
+            "title": "Infrastructure as code with Terraform",
+            "text": "Define cloud infrastructure in code so it can be reviewed, reused and rebuilt."
           },
           {
-            "title": "[Module 8 title]",
-            "text": "[What learners do in this module]"
+            "title": "CI/CD pipelines",
+            "text": "Automate building, testing and deploying applications with GitHub Actions."
           }
-        ],
-        "summary": "[One line about what this phase covers]"
+        ]
       },
       {
-        "name": "Phase 3 · [Phase name]",
+        "name": "Phase 3 · Reliability, security & cost",
+        "summary": "Keep systems healthy, secure and affordable in production.",
         "modules": [
           {
-            "title": "[Module 9 title]",
-            "text": "[What learners do in this module]"
+            "title": "Monitoring & observability",
+            "text": "Set up metrics, logs, dashboards and alerts with Prometheus and Grafana."
           },
           {
-            "title": "[Module 10 title]",
-            "text": "[What learners do in this module]"
+            "title": "Cloud security & access control",
+            "text": "Secure accounts with IAM, secrets management and network controls."
           },
           {
-            "title": "[Module 11 title]",
-            "text": "[What learners do in this module]"
+            "title": "AIOps & cost optimisation",
+            "text": "Use AI to spot anomalies and automate responses, and keep cloud bills under control."
           },
           {
-            "title": "[Module 12 title]",
-            "text": "[What learners do in this module]"
+            "title": "Capstone build",
+            "text": "Design, deploy and operate a production-style cloud system with mentor support."
           }
-        ],
-        "summary": "[One line about what this phase covers]"
+        ]
       }
     ],
     "tools": [
-      "[Tool 1]",
-      "[Tool 2]",
-      "[Tool 3]",
-      "[Tool 4]",
-      "[Tool 5]",
-      "[Tool 6]"
+      "Linux",
+      "Bash",
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "GitHub Actions",
+      "Prometheus",
+      "Grafana",
+      "Python",
+      "GitHub Copilot",
+      "ChatGPT"
     ],
-    "offer": "[Offer line, e.g. apply today and get a free bonus resource]",
+    "offer": "Apply today and get a free cloud interview question bank",
     "experts": null,
-    "brochure": "",
+    "brochure": "assets/brochures/ai-cloud-engineer.pdf",
     "mentors": [
       {
         "name": "[Mentor 1 name]",
@@ -398,36 +410,36 @@
     ],
     "projects": [
       {
-        "title": "[Project 1 title]",
-        "company": "[Company or domain]",
-        "text": "[What learners build in this project and the problem it solves.]",
+        "title": "Auto-scaling web platform",
+        "company": "E-commerce",
+        "text": "Deploy a web application behind a load balancer that scales up for sale-day traffic and back down to save cost.",
         "brief": ""
       },
       {
-        "title": "[Project 2 title]",
-        "company": "[Company or domain]",
-        "text": "[What learners build in this project and the problem it solves.]",
+        "title": "Zero-downtime delivery pipeline",
+        "company": "SaaS",
+        "text": "Build a CI/CD pipeline that tests, containerises and rolls out every change to Kubernetes without taking the app offline.",
         "brief": ""
       },
       {
-        "title": "[Project 3 title]",
-        "company": "[Company or domain]",
-        "text": "[What learners build in this project and the problem it solves.]",
+        "title": "AI-assisted incident monitor",
+        "company": "Operations",
+        "text": "Set up monitoring and alerts, and add an AI step that summarises logs and suggests likely causes when something breaks.",
         "brief": ""
       }
     ],
     "perks": [
       {
-        "title": "[Career support item 1]",
-        "text": "[Short description]"
+        "title": "Certification guidance",
+        "text": "Get a study plan and practice material for popular cloud certifications."
       },
       {
-        "title": "[Career support item 2]",
-        "text": "[Short description]"
+        "title": "Mock technical interviews",
+        "text": "Practise cloud, DevOps and troubleshooting interviews with feedback from working engineers."
       },
       {
-        "title": "[Career support item 3]",
-        "text": "[Short description]"
+        "title": "Résumé & LinkedIn support",
+        "text": "Present your cloud projects and architecture decisions in a way recruiters understand."
       }
     ],
     "pricing": {
@@ -436,32 +448,32 @@
       "note": "[Offer note, e.g. special price for the next 15 seats]",
       "emi": "[No-cost EMI available]",
       "includes": [
-        "[What's included 1]",
-        "[What's included 2]",
-        "[What's included 3]",
-        "[What's included 4]"
+        "Live mentor-led sessions and recordings",
+        "Guided hands-on cloud labs",
+        "Capstone project and demo day",
+        "Certificate of completion"
       ]
     },
     "faqs": [
       {
-        "q": "[Question 1]",
-        "a": "[Answer]"
+        "q": "Do I need prior IT or coding experience?",
+        "a": "No prior cloud experience is needed. Basic computer skills are enough to start, and the program covers Linux and scripting from the beginning."
       },
       {
-        "q": "[Question 2]",
-        "a": "[Answer]"
+        "q": "Which cloud platform will I learn?",
+        "a": "The program is built mainly on AWS. The concepts and tools you learn, such as Docker, Kubernetes and Terraform, carry over to Azure and Google Cloud."
       },
       {
-        "q": "[Question 3]",
-        "a": "[Answer]"
+        "q": "Will I pay for cloud usage during the program?",
+        "a": "Labs are designed to fit within free-tier limits where possible, and you learn how to set budgets and alerts so there are no surprise bills."
       },
       {
-        "q": "[Question 4]",
-        "a": "[Answer]"
+        "q": "Can I join while working or studying?",
+        "a": "Yes. Sessions are scheduled for working professionals and students, and recordings are available if you miss a class."
       },
       {
-        "q": "[Question 5]",
-        "a": "[Answer]"
+        "q": "What kind of roles can this lead to?",
+        "a": "Graduates typically apply for roles such as cloud engineer, DevOps engineer, site reliability engineer or cloud support engineer."
       }
     ]
   },
@@ -477,124 +489,129 @@
     "glance": [
       {
         "label": "AI-first curriculum",
-        "title": "[Headline for ai-first curriculum]",
-        "text": "[Two or three sentences describing this part of the program.]",
+        "title": "Learn to defend systems with AI on your side",
+        "text": "You build a strong base in networks, systems and attacks, then use AI to analyse threats, triage alerts and investigate incidents faster. Everything is practised in safe, legal lab environments.",
         "points": [
-          "[Point 1]",
-          "[Point 2]",
-          "[Point 3]"
+          "Networking & system security",
+          "Ethical hacking & web security",
+          "AI for threat detection & response"
         ]
       },
       {
         "label": "Capstone project",
-        "title": "[Headline for capstone project]",
-        "text": "[Two or three sentences describing this part of the program.]",
+        "title": "Secure a realistic organisation end to end",
+        "text": "You assess a simulated company environment, find and report its weaknesses, then set up monitoring and an incident response plan to defend it, with mentors reviewing each step.",
         "points": [
-          "[Point 1]",
-          "[Point 2]",
-          "[Point 3]"
+          "Full security assessment",
+          "Professional findings report",
+          "Detection and response plan"
         ]
       },
       {
         "label": "Demo day",
-        "title": "[Headline for demo day]",
-        "text": "[Two or three sentences describing this part of the program.]",
+        "title": "Present findings like a security professional",
+        "text": "You present your capstone findings to mentors, peers and hiring partners, explaining the risks you found, their business impact and how to fix them.",
         "points": [
-          "[Point 1]",
-          "[Point 2]",
-          "[Point 3]"
+          "Findings walkthrough",
+          "Feedback from industry guests",
+          "Recorded demo for your portfolio"
         ]
       },
       {
         "label": "Careers & beyond",
-        "title": "[Headline for careers & beyond]",
-        "text": "[Two or three sentences describing this part of the program.]",
+        "title": "Get ready for security roles",
+        "text": "We help you prepare for security certifications and interviews, and turn your lab work and reports into a portfolio employers can trust.",
         "points": [
-          "[Point 1]",
-          "[Point 2]",
-          "[Point 3]"
+          "Certification preparation guidance",
+          "Mock technical interviews",
+          "Alumni community access"
         ]
       }
     ],
     "phases": [
       {
-        "name": "Phase 1 · [Phase name]",
+        "name": "Phase 1 · Security foundations",
+        "summary": "How systems and networks work, and how they are attacked.",
         "modules": [
           {
-            "title": "[Module 1 title]",
-            "text": "[What learners do in this module]"
+            "title": "Networking for security",
+            "text": "Understand TCP/IP, ports, protocols and how traffic moves, then capture and read it with Wireshark."
           },
           {
-            "title": "[Module 2 title]",
-            "text": "[What learners do in this module]"
+            "title": "Linux & Windows security",
+            "text": "Harden operating systems, manage users and permissions, and read system logs."
           },
           {
-            "title": "[Module 3 title]",
-            "text": "[What learners do in this module]"
+            "title": "Threats, risks & frameworks",
+            "text": "Learn common attack types and how frameworks like MITRE ATT&CK and the OWASP Top 10 describe them."
           },
           {
-            "title": "[Module 4 title]",
-            "text": "[What learners do in this module]"
+            "title": "AI tools for security work",
+            "text": "Use AI assistants to explain logs, research vulnerabilities and write scripts safely."
           }
-        ],
-        "summary": "[One line about what this phase covers]"
+        ]
       },
       {
-        "name": "Phase 2 · [Phase name]",
+        "name": "Phase 2 · Offensive security",
+        "summary": "Think like an attacker, ethically and within the rules.",
         "modules": [
           {
-            "title": "[Module 5 title]",
-            "text": "[What learners do in this module]"
+            "title": "Ethical hacking methodology",
+            "text": "Follow a structured, authorised approach to reconnaissance, scanning and exploitation in labs."
           },
           {
-            "title": "[Module 6 title]",
-            "text": "[What learners do in this module]"
+            "title": "Web application security",
+            "text": "Find and fix vulnerabilities such as injection and broken access control using Burp Suite."
           },
           {
-            "title": "[Module 7 title]",
-            "text": "[What learners do in this module]"
+            "title": "Vulnerability assessment",
+            "text": "Scan systems, rank risks and write clear reports with practical fixes."
           },
           {
-            "title": "[Module 8 title]",
-            "text": "[What learners do in this module]"
+            "title": "Cloud & identity security",
+            "text": "Spot common cloud misconfigurations and secure accounts, keys and access."
           }
-        ],
-        "summary": "[One line about what this phase covers]"
+        ]
       },
       {
-        "name": "Phase 3 · [Phase name]",
+        "name": "Phase 3 · Defence & response",
+        "summary": "Detect, investigate and respond to real-world attacks.",
         "modules": [
           {
-            "title": "[Module 9 title]",
-            "text": "[What learners do in this module]"
+            "title": "Security operations & SIEM",
+            "text": "Collect and search logs, build detection rules and triage alerts like a SOC analyst."
           },
           {
-            "title": "[Module 10 title]",
-            "text": "[What learners do in this module]"
+            "title": "AI-driven threat detection",
+            "text": "Use machine learning and AI assistants to spot unusual activity and reduce alert noise."
           },
           {
-            "title": "[Module 11 title]",
-            "text": "[What learners do in this module]"
+            "title": "Incident response & forensics",
+            "text": "Contain incidents, gather evidence and write up what happened and how to prevent it."
           },
           {
-            "title": "[Module 12 title]",
-            "text": "[What learners do in this module]"
+            "title": "Capstone build",
+            "text": "Assess and defend a simulated organisation from end to end with mentor support."
           }
-        ],
-        "summary": "[One line about what this phase covers]"
+        ]
       }
     ],
     "tools": [
-      "[Tool 1]",
-      "[Tool 2]",
-      "[Tool 3]",
-      "[Tool 4]",
-      "[Tool 5]",
-      "[Tool 6]"
+      "Kali Linux",
+      "Wireshark",
+      "Nmap",
+      "Burp Suite",
+      "Metasploit",
+      "Splunk",
+      "Wazuh",
+      "Python",
+      "MITRE ATT&CK",
+      "OWASP ZAP",
+      "ChatGPT"
     ],
-    "offer": "[Offer line, e.g. apply today and get a free bonus resource]",
+    "offer": "Apply today and get a free hands-on security lab starter kit",
     "experts": null,
-    "brochure": "",
+    "brochure": "assets/brochures/ai-cyber-security-expert.pdf",
     "mentors": [
       {
         "name": "[Mentor 1 name]",
@@ -631,36 +648,36 @@
     ],
     "projects": [
       {
-        "title": "[Project 1 title]",
-        "company": "[Company or domain]",
-        "text": "[What learners build in this project and the problem it solves.]",
+        "title": "Web app penetration test",
+        "company": "Fintech",
+        "text": "Carry out an authorised test of a deliberately vulnerable banking app, then write a professional report ranking each finding and its fix.",
         "brief": ""
       },
       {
-        "title": "[Project 2 title]",
-        "company": "[Company or domain]",
-        "text": "[What learners build in this project and the problem it solves.]",
+        "title": "SOC monitoring setup",
+        "company": "Healthcare",
+        "text": "Collect logs into a SIEM, build detection rules and dashboards, and triage simulated attacks on a hospital network.",
         "brief": ""
       },
       {
-        "title": "[Project 3 title]",
-        "company": "[Company or domain]",
-        "text": "[What learners build in this project and the problem it solves.]",
+        "title": "AI phishing detector",
+        "company": "Email security",
+        "text": "Build a tool that uses AI to flag suspicious emails and explains to users why a message looks like phishing.",
         "brief": ""
       }
     ],
     "perks": [
       {
-        "title": "[Career support item 1]",
-        "text": "[Short description]"
+        "title": "Certification guidance",
+        "text": "Get a study plan and practice material for popular entry-level security certifications."
       },
       {
-        "title": "[Career support item 2]",
-        "text": "[Short description]"
+        "title": "Mock technical interviews",
+        "text": "Practise security scenarios and technical questions with feedback from working professionals."
       },
       {
-        "title": "[Career support item 3]",
-        "text": "[Short description]"
+        "title": "Résumé & LinkedIn support",
+        "text": "Present your labs, reports and projects in a way security hiring managers value."
       }
     ],
     "pricing": {
@@ -669,32 +686,32 @@
       "note": "[Offer note, e.g. special price for the next 15 seats]",
       "emi": "[No-cost EMI available]",
       "includes": [
-        "[What's included 1]",
-        "[What's included 2]",
-        "[What's included 3]",
-        "[What's included 4]"
+        "Live mentor-led sessions and recordings",
+        "Safe, hands-on virtual security labs",
+        "Capstone project and demo day",
+        "Certificate of completion"
       ]
     },
     "faqs": [
       {
-        "q": "[Question 1]",
-        "a": "[Answer]"
+        "q": "Do I need a technical background to join?",
+        "a": "No. The program starts with networking and operating system basics. Curiosity and regular practice matter more than prior experience."
       },
       {
-        "q": "[Question 2]",
-        "a": "[Answer]"
+        "q": "Is ethical hacking legal?",
+        "a": "Yes, when it is authorised. All offensive practice in this program happens in isolated labs built for training, and you learn the rules and ethics that professionals follow."
       },
       {
-        "q": "[Question 3]",
-        "a": "[Answer]"
+        "q": "What equipment do I need?",
+        "a": "A laptop with a stable internet connection. Labs run in virtual machines or in the browser, and we help you set everything up."
       },
       {
-        "q": "[Question 4]",
-        "a": "[Answer]"
+        "q": "Can I join while working or studying?",
+        "a": "Yes. Sessions are scheduled for working professionals and students, and recordings are available if you miss a class."
       },
       {
-        "q": "[Question 5]",
-        "a": "[Answer]"
+        "q": "What kind of roles can this lead to?",
+        "a": "Graduates typically apply for roles such as SOC analyst, security analyst, vulnerability assessment analyst or junior penetration tester."
       }
     ]
   },
@@ -710,124 +727,129 @@
     "glance": [
       {
         "label": "AI-first curriculum",
-        "title": "[Headline for ai-first curriculum]",
-        "text": "[Two or three sentences describing this part of the program.]",
+        "title": "Learn analysis the way modern teams do it",
+        "text": "You master Excel, SQL, Python and Power BI, and use AI assistants to clean data, write queries and find insights faster, while learning to check that the answers are right.",
         "points": [
-          "[Point 1]",
-          "[Point 2]",
-          "[Point 3]"
+          "Excel, SQL & Python",
+          "Power BI & Tableau dashboards",
+          "AI-assisted analysis every week"
         ]
       },
       {
         "label": "Capstone project",
-        "title": "[Headline for capstone project]",
-        "text": "[Two or three sentences describing this part of the program.]",
+        "title": "Solve a real business problem with data",
+        "text": "You take a messy real-world dataset from question to recommendation: cleaning it, analysing it, building a dashboard and presenting what the business should do next.",
         "points": [
-          "[Point 1]",
-          "[Point 2]",
-          "[Point 3]"
+          "Real-world dataset",
+          "Interactive dashboard",
+          "Clear business recommendations"
         ]
       },
       {
         "label": "Demo day",
-        "title": "[Headline for demo day]",
-        "text": "[Two or three sentences describing this part of the program.]",
+        "title": "Tell the story behind the numbers",
+        "text": "You present your capstone to mentors, peers and hiring partners, showing how your analysis answers a real question and what decisions it supports.",
         "points": [
-          "[Point 1]",
-          "[Point 2]",
-          "[Point 3]"
+          "Insight presentation",
+          "Feedback from industry guests",
+          "Recorded demo for your portfolio"
         ]
       },
       {
         "label": "Careers & beyond",
-        "title": "[Headline for careers & beyond]",
-        "text": "[Two or three sentences describing this part of the program.]",
+        "title": "Get ready for data roles",
+        "text": "We help you build a portfolio of case studies and dashboards, and prepare you for SQL tests, case interviews and take-home assignments.",
         "points": [
-          "[Point 1]",
-          "[Point 2]",
-          "[Point 3]"
+          "Portfolio & case study review",
+          "Mock SQL & case interviews",
+          "Alumni community access"
         ]
       }
     ],
     "phases": [
       {
-        "name": "Phase 1 · [Phase name]",
+        "name": "Phase 1 · Data foundations",
+        "summary": "The core skills every analyst uses daily.",
         "modules": [
           {
-            "title": "[Module 1 title]",
-            "text": "[What learners do in this module]"
+            "title": "Thinking like an analyst",
+            "text": "Turn vague business questions into clear, measurable ones and plan how to answer them."
           },
           {
-            "title": "[Module 2 title]",
-            "text": "[What learners do in this module]"
+            "title": "Excel for analysis",
+            "text": "Clean, summarise and explore data with formulas, pivot tables and charts."
           },
           {
-            "title": "[Module 3 title]",
-            "text": "[What learners do in this module]"
+            "title": "Statistics essentials",
+            "text": "Use averages, distributions, correlation and sampling to avoid misleading conclusions."
           },
           {
-            "title": "[Module 4 title]",
-            "text": "[What learners do in this module]"
+            "title": "AI assistants for analysis",
+            "text": "Use AI tools to explain data, suggest analyses and draft formulas, and learn to verify them."
           }
-        ],
-        "summary": "[One line about what this phase covers]"
+        ]
       },
       {
-        "name": "Phase 2 · [Phase name]",
+        "name": "Phase 2 · SQL & Python",
+        "summary": "Work with real databases and larger datasets.",
         "modules": [
           {
-            "title": "[Module 5 title]",
-            "text": "[What learners do in this module]"
+            "title": "SQL for data analysis",
+            "text": "Query databases with joins, aggregations, subqueries and window functions."
           },
           {
-            "title": "[Module 6 title]",
-            "text": "[What learners do in this module]"
+            "title": "Python & pandas",
+            "text": "Load, clean and reshape data in Python notebooks."
           },
           {
-            "title": "[Module 7 title]",
-            "text": "[What learners do in this module]"
+            "title": "Exploratory data analysis",
+            "text": "Find patterns, outliers and trends, and visualise them with Python charting libraries."
           },
           {
-            "title": "[Module 8 title]",
-            "text": "[What learners do in this module]"
+            "title": "AI-assisted SQL & Python",
+            "text": "Write and debug queries and scripts faster with AI, and check the results are correct."
           }
-        ],
-        "summary": "[One line about what this phase covers]"
+        ]
       },
       {
-        "name": "Phase 3 · [Phase name]",
+        "name": "Phase 3 · Visualisation & storytelling",
+        "summary": "Turn analysis into decisions people act on.",
         "modules": [
           {
-            "title": "[Module 9 title]",
-            "text": "[What learners do in this module]"
+            "title": "Dashboards with Power BI",
+            "text": "Model data and build interactive dashboards that update automatically."
           },
           {
-            "title": "[Module 10 title]",
-            "text": "[What learners do in this module]"
+            "title": "Tableau & visual design",
+            "text": "Choose the right chart and design visuals that are clear and honest."
           },
           {
-            "title": "[Module 11 title]",
-            "text": "[What learners do in this module]"
+            "title": "Data storytelling",
+            "text": "Structure findings into a clear narrative and present recommendations to stakeholders."
           },
           {
-            "title": "[Module 12 title]",
-            "text": "[What learners do in this module]"
+            "title": "Capstone build",
+            "text": "Analyse a real-world dataset from question to dashboard to recommendation with mentor support."
           }
-        ],
-        "summary": "[One line about what this phase covers]"
+        ]
       }
     ],
     "tools": [
-      "[Tool 1]",
-      "[Tool 2]",
-      "[Tool 3]",
-      "[Tool 4]",
-      "[Tool 5]",
-      "[Tool 6]"
+      "Excel",
+      "Google Sheets",
+      "SQL",
+      "MySQL",
+      "Python",
+      "pandas",
+      "Jupyter",
+      "Power BI",
+      "Tableau",
+      "ChatGPT",
+      "Microsoft Copilot"
     ],
-    "offer": "[Offer line, e.g. apply today and get a free bonus resource]",
+    "offer": "Apply today and get a free library of AI prompts for data analysis",
     "experts": null,
-    "brochure": "",
+    "brochure": "assets/brochures/ai-data-analyst.pdf",
     "mentors": [
       {
         "name": "[Mentor 1 name]",
@@ -864,36 +886,36 @@
     ],
     "projects": [
       {
-        "title": "[Project 1 title]",
-        "company": "[Company or domain]",
-        "text": "[What learners build in this project and the problem it solves.]",
+        "title": "Sales performance dashboard",
+        "company": "Retail",
+        "text": "Analyse store and product sales to find what drives revenue, then build a Power BI dashboard for regional managers.",
         "brief": ""
       },
       {
-        "title": "[Project 2 title]",
-        "company": "[Company or domain]",
-        "text": "[What learners build in this project and the problem it solves.]",
+        "title": "Customer churn analysis",
+        "company": "Telecom",
+        "text": "Use SQL and Python to find which customers are likely to leave and why, and recommend ways to keep them.",
         "brief": ""
       },
       {
-        "title": "[Project 3 title]",
-        "company": "[Company or domain]",
-        "text": "[What learners build in this project and the problem it solves.]",
+        "title": "Marketing campaign insights",
+        "company": "E-commerce",
+        "text": "Measure how different campaigns perform, use AI to summarise customer reviews, and show where budget should go next.",
         "brief": ""
       }
     ],
     "perks": [
       {
-        "title": "[Career support item 1]",
-        "text": "[Short description]"
+        "title": "Portfolio & case study review",
+        "text": "Mentors help you turn your projects into clear case studies and dashboards employers can explore."
       },
       {
-        "title": "[Career support item 2]",
-        "text": "[Short description]"
+        "title": "Mock SQL & case interviews",
+        "text": "Practise SQL tests and business case questions with feedback from working analysts."
       },
       {
-        "title": "[Career support item 3]",
-        "text": "[Short description]"
+        "title": "Résumé & LinkedIn support",
+        "text": "Present your analyses and the business impact behind them in a way recruiters notice."
       }
     ],
     "pricing": {
@@ -902,32 +924,32 @@
       "note": "[Offer note, e.g. special price for the next 15 seats]",
       "emi": "[No-cost EMI available]",
       "includes": [
-        "[What's included 1]",
-        "[What's included 2]",
-        "[What's included 3]",
-        "[What's included 4]"
+        "Live mentor-led sessions and recordings",
+        "Real-world datasets and guided exercises",
+        "Capstone project and demo day",
+        "Certificate of completion"
       ]
     },
     "faqs": [
       {
-        "q": "[Question 1]",
-        "a": "[Answer]"
+        "q": "Do I need to be good at maths or coding?",
+        "a": "No. You need comfort with basic arithmetic. Statistics, SQL and Python are taught from the beginning with plenty of practice."
       },
       {
-        "q": "[Question 2]",
-        "a": "[Answer]"
+        "q": "How is this different from a regular data analytics course?",
+        "a": "Alongside the core tools, you learn to use AI assistants at every step of analysis, and how to check their output so your conclusions are reliable."
       },
       {
-        "q": "[Question 3]",
-        "a": "[Answer]"
+        "q": "What will I have built by the end?",
+        "a": "A portfolio of dashboards and case studies built on real-world datasets, including a capstone you present at demo day."
       },
       {
-        "q": "[Question 4]",
-        "a": "[Answer]"
+        "q": "Can I join while working or studying?",
+        "a": "Yes. Sessions are scheduled for working professionals and students, and recordings are available if you miss a class."
       },
       {
-        "q": "[Question 5]",
-        "a": "[Answer]"
+        "q": "What kind of roles can this lead to?",
+        "a": "Graduates typically apply for roles such as data analyst, business analyst, reporting analyst or business intelligence analyst."
       }
     ]
   }
